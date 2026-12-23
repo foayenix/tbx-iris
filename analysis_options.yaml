@@ -1,5 +1,10 @@
 include: package:flutter_lints/flutter.yaml
 
+analyzer:
+  exclude:
+    # Pasted fragments kept for reference. It is not part of the app.
+    - iris_app_example_code.dart
+
 linter:
   rules:
     - avoid_print: false

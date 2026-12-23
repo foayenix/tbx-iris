@@ -31,8 +31,8 @@ class _ArtStyleSelectorScreenState extends State<ArtStyleSelectorScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final freeStyles = ArtStyles.allStyles.where((s) => !s.isPro).toList();
-    final proStyles = ArtStyles.allStyles.where((s) => s.isPro).toList();
+    final freeStyles = ArtStyle.allStyles.where((s) => !s.isPro).toList();
+    final proStyles = ArtStyle.allStyles.where((s) => s.isPro).toList();
 
     return Scaffold(
       appBar: AppBar(

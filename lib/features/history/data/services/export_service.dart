@@ -4,6 +4,7 @@
 import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
+import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -59,7 +60,7 @@ class ExportService {
     buffer.writeln('-'.padRight(50, '-'));
     buffer.writeln('IRIS COLOR PROFILE');
     buffer.writeln('-'.padRight(50, '-'));
-    buffer.writeln('Dominant Color: ${analysis.overallColorProfile.dominantColor}');
+    buffer.writeln('Dominant Color: ${analysis.overallColorProfile.primaryColor.displayName}');
     buffer.writeln('Description: ${analysis.overallColorProfile.description}');
     buffer.writeln();
 
@@ -326,6 +327,3 @@ class ExportFormat {
 
   static const List<ExportFormat> allFormats = [json, csv, text];
 }
-
-// Import IconData
-import 'package:flutter/material.dart';

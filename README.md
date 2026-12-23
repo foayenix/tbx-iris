@@ -472,8 +472,7 @@ Phase 6 has been successfully completed with advanced analytics and data managem
 
 ### Prerequisites
 
-- Flutter SDK 3.5+ (when running on a machine with Flutter installed)
-- Dart 3.5+
+- Flutter SDK 3.50 or newer (tested with 3.50.4)
 - iOS 12+ / Android 21+
 - Xcode 15+ (for iOS development)
 - Android Studio (for Android development)
@@ -489,6 +488,11 @@ cd tbx-iris
 2. Install dependencies:
 ```bash
 flutter pub get
+```
+
+For iOS, create the rest of the Xcode project first (first time only):
+```bash
+flutter create --platforms=ios .
 ```
 
 3. Configure API keys (for Phase 4 - Art Generation):

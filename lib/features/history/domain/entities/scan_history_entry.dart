@@ -123,7 +123,7 @@ class ScanHistoryEntry {
       'insightCount': analysis.insights.length,
       'bodySystems': analysis.bodySystems,
       'confidence': analysis.analysisConfidence,
-      'colorType': analysis.overallColorProfile.dominantColor.toString(),
+      'colorType': analysis.overallColorProfile.primaryColor.toString(),
     };
   }
 
